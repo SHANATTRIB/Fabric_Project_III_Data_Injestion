@@ -1,0 +1,19 @@
+TABLE,COLUMN,PROBLEM,ROWS_CHANGED
+Contacts,(whole row),duplicate row,50
+Contacts,CONTACT_NAME,extra space,125
+Customers,CUSTOMER_NAME,extra space or upper case,160
+Customers,EMAIL,blank or invalid email,100
+Products,PRODUCT_NAME,inconsistent case,60
+Quote_Approvals,(whole row),duplicate row,30
+Quote_Header,COUNTRY,spelling variant,300
+Quote_Header,CREATED_DATE,mixed date format,480
+Quote_Header,CUSTOMER_KEY,key with no match,60
+Quote_Header,DATE_ORDERED,mixed date format,176
+Quote_Header,DATE_QUOTED,mixed date format,480
+Quote_Header,QUOTE_STATUS,inconsistent case or space,420
+Quote_Header,SALES_PERSON_KEY,blank key,60
+Quote_Header,VALID_TO_DATE,mixed date format,480
+Quote_Lines,QUANTITY_QUOTED,negative quantity,65
+Quote_Lines,TOTAL_SQUARE_FEET,blank,520
+Quote_Lines,UNIT_PRICE,number stored as text,390
+Quote_Status_History,(whole row),duplicate row,100
